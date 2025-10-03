@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 1rem;
+  height: 100%;
+  background-color: rgba(4, 64, 75, 0.904);
+  border-radius: 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+h2 {
+  color: rgba(27, 26, 26, 0.918);
+  padding: 1rem;
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+  padding: 1.5rem;
+  color: white;
+}
+
+.imagen {
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
+}
+.lineas {
+  font-style: none;
+}
+
+.cabecera {
+  background: #222831;
+  color: #fff;
+  padding: 1.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.titulo1 {
+  font-size: 2rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.navega {
+  display: flex;
+  gap: 1rem;
+}
+
+.nava-a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 10px;
+  transition: background 0.3s, color 0.3s;
+  font-style: none;
+}
+
+.nava-a:hover {
+  background: #9fa5a5;
+  color: #969fadf3;
+}
+.desarrollo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem;
+  background: rgba(224, 201, 177, 0.863);
+}
+
+.lineas {
+  font-style: none;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.lineas-A {
+  text-decoration-style: none;
+  color: white;
+}
+
+main {
+  padding: 1rem;
+}
+
+article {
+  text-align: flex-start;
+  gap: 1rem;
+}
+
+.arreglo-foot {
+  background-color: rgba(16, 189, 151, 0.466);
+}
+
+footer {
+  padding: 0.25rem;
+  text-align: center;
+
+  font-family: Arial, sans-serif;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+
+/* <li class="lineas">Post 1</li>
+          <br />
+          <li class="lineas">Post 2</li>
+          <br />
+          <li class="lineas">Post 3</li>
+          <br /> */
